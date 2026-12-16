@@ -1,0 +1,5 @@
+.harness/
+__pycache__/
+*.pyc
+.env
+hello.py
